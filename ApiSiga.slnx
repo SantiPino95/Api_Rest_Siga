@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ApiSiga.Api/ApiSiga.Api.csproj" />
+    <Project Path="src/ApiSiga.Contracts/ApiSiga.Contracts.csproj" />
+    <Project Path="src/ApiSiga.Core/ApiSiga.Core.csproj" />
+    <Project Path="src/ApiSiga.Infrastructure/ApiSiga.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/ApiSiga.Tests/ApiSiga.Tests.csproj" />
+  </Folder>
+</Solution>

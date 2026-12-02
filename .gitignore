@@ -1,0 +1,25 @@
+# Archivos generados por compilación y herramientas
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Datos locales de ejecución (fotos subidas, bases de datos de prueba)
+src/ApiSiga.Api/datos/
+*.db
+*.db-shm
+*.db-wal
+
+# Resultados de pruebas y cobertura
+TestResults/
+coverage/
+*.trx
+
+# Archivos del sistema operativo y del editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
